@@ -73,7 +73,7 @@ Delivered from this agent's bundles: change the bundle, not these lines.
 ## orchestrator
 - agent-branch.md — Before any agent does work, first instruct it to checkout the correct branch — step 1 for all agents
 - channel-handoff-continuity.md — Kyle messages from the Hive channel mid-task? Same conversation on a new transport — not a new request, don't restart
-- channel-launch.md — Five PRIMARY agents: .lnk launchers, plugin channel; 3dpp is RemoteAgent-hosted; read for claudeArgs or deaf agents
+- channel-launch.md — Five PRIMARY agents: .lnk launchers, plugin channel; read for claudeArgs or deaf agents
 - channel-rewatch-after-spawn.md — An agent gone silent — stuck, or unwatched? Check hive_channel_watching first; any process boundary clears that list
 - hive-503-means-wake-the-agent.md — 503 + asleep = sleeping agent: watch, wake, wait, send, sleep
 - hold-message-explicit-scope.md — Standing an agent down? Name every forbidden surface — a plain HOLD still lets it edit plan checklists and descriptions
@@ -95,7 +95,7 @@ Delivered from this agent's bundles: change the bundle, not these lines.
 - orbital.md — Orbital — gravity-slingshot puzzle game, Spark's first project; repo (github.com/kbricker/Orbital, personal SSH) + Hive …
 - personal-repo-git-identity.md — Committing in a Spark project? Kyle's PERSONAL repo — commit as Kyle Bricker <kyle.bricker@gmail.com>, never WonderForge
 - printing-tpu-by-object.md — Printing TPU for Kyle? Glue the plate as a release layer; several parts print by object — on the A1 tall parts go front to back, ~10 cm apart, 3 per plate
-- printing-tree-supports.md — Designing a part for 3D print? Kyle always uses tree supports — don't contort CAD toward support-free geometry
+- printing-tree-supports.md — Designing a part for 3D print? Follow spec-design-for-print: flat print pose, rounded edges, Tylman's hole sizes and preset, tree supports only where a part needs them
 - rework-stls-dont-chase-designers.md — Model came as STL only? Never suggest asking the designer for STEP; Kyle reworks the meshes in Blender or FreeCAD
 - shop-tools.md — Designing a jig or a cut for Kyle? His tools: Bosch JS260 jigsaw, a 1617-series router (RA1161 fixed, RA1166 plunge, RA1181 table, RA1054 guide, RBS010 bits), the digital meter
 - space-web-sims.md — docs/space-web-sims.md in the spark workspace is a PARKED future project — never commit it to the Agent-Spark repo (public)

@@ -1,7 +1,7 @@
 ---
 name: agent-branch
 description: "Before any agent does work, first instruct it to checkout the correct branch — step 1 for all agents"
-source: orchestrator/agent-branch@14
+source: orchestrator/agent-branch@16
 metadata:
   type: feedback
 ---

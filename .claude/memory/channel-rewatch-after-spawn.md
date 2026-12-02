@@ -1,12 +1,12 @@
 ---
 name: channel-rewatch-after-spawn
 description: "An agent gone silent — stuck, or unwatched? Check hive_channel_watching first; any process boundary clears that list"
-source: orchestrator/channel-rewatch-after-spawn@14
+source: orchestrator/channel-rewatch-after-spawn@16
 metadata:
   type: feedback
 ---
 
-**Watch lists are process-local — any process boundary clears them.** A restart empties the list on either launch path (dev flag or `--channels plugin:hive-channel@wonderforge`); this is expected, not a migration symptom (confirmed 2026-08-03: both overwatch's and its own list read `(none)` after restart, though it knew it had `3dproppipeline` watched before).
+**Watch lists are process-local — any process boundary clears them.** A restart empties the list on either launch path (dev flag or `--channels plugin:hive-channel@wonderforge`); this is expected, not a migration symptom (confirmed 2026-08-03: two agents' lists both read `(none)` after a restart, though one had been watching another agent before).
 
 An empty watch list produces **exactly the same observation as a quiet fleet** — silence, no error, no warning. Don't diagnose silence as "agents still working" or a channel fault until `hive_channel_watching` has been checked.
 

@@ -1,7 +1,7 @@
 ---
 name: plan-preconditions
 description: "Moving a plan past Planning? Name each stateful surface's lifecycle and each async flow's staleness/single-flight guard"
-source: core/plan-preconditions@97
+source: core/plan-preconditions@99
 metadata:
   type: feedback
 ---
