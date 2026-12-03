@@ -28,7 +28,8 @@
     ],
     "additionalDirectories": [
       "C:/Projects/webstorm/orbital",
-      "C:/Projects/TendWright"
+      "C:/Projects/TendWright",
+      "C:/Projects/webstorm/kylebricker.com"
     ],
     "deny": [
       "Bash(git * worktree remove *..*)"

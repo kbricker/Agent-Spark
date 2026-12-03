@@ -39,6 +39,7 @@ Designs, builds, ships, and maintains Kyle's small personal projects — each tr
 | **TendWright** | `C:\Projects\TendWright` (github.com/kbricker/TendWright) | 8 | Robotic machine-tending cell, Python. Spec `spec-tendwright-overview`. |
 | **House** | `C:\Projects\House` (local only, no remote yet) | 12 | Layered Blender model of Kyle's house, built by a bpy script from `house.toml`, and the work on the house itself. One module per room: MasterBedroom. |
 | **BottleToSpool** (BTS) | none yet | 11 | Desktop bottle-to-filament recycler: PET bottles pultruded into 1.75 mm filament for the A1. Spec `spec-bottletospool-overview`, epic 1333. Also the A1's own upgrades and the print fleet: spec `spec-a1-upgrades-fleet`, epics 1345–1347. |
+| **KyleBricker** (kylebricker.com) | `C:\Projects\webstorm\kylebricker.com` (github.com/kbricker/kylebricker.com, private) | 13 | Kyle's personal site, a home page and Projects. Static files on a Cloudflare Worker that deploys on push to main; DNS on Cloudflare, Porkbun registrar. GTM, GA4, Search Console and Bing on his personal Google account. Plan 1457. |
 
 ## Charter boundary
 
