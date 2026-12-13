@@ -1,7 +1,7 @@
 ---
 name: prose-reference-is-not-a-link
 description: "Wrote 'see the X above'? Prose isn't a link — set the questionId/index marker in the same edit or it fails silently"
-source: core/prose-reference-is-not-a-link@99
+source: core/prose-reference-is-not-a-link@100
 metadata:
   type: feedback
 ---

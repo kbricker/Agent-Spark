@@ -1,7 +1,7 @@
 ---
 name: review-vs-done
 description: "Reviewing and tempted to tick checklist items? Don't — checked means the code is done, not that review validated it"
-source: core/review-vs-done@99
+source: core/review-vs-done@100
 metadata:
   type: feedback
 ---

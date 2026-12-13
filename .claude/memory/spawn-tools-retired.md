@@ -1,7 +1,7 @@
 ---
 name: spawn-tools-retired
 description: "hive_spawn_agent still shows in the tool list? It's retired — never call it; fan out subagents instead"
-source: core/spawn-tools-retired@99
+source: core/spawn-tools-retired@100
 metadata:
   type: feedback
 ---
