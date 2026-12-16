@@ -1,7 +1,7 @@
 ---
 name: channel-launch
 description: "Five PRIMARY agents: .lnk launchers, plugin channel; read for claudeArgs or deaf agents"
-source: orchestrator/channel-launch@16
+source: orchestrator/channel-launch@18
 metadata:
   type: reference
 ---

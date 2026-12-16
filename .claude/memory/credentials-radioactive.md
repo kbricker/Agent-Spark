@@ -1,7 +1,7 @@
 ---
 name: credentials-radioactive
 description: "Task would have you read, paste, or handle a key or token? Stop — credentials are radioactive, route it to forge"
-source: core/credentials-radioactive@104
+source: core/credentials-radioactive@106
 metadata:
   type: feedback
 ---

@@ -1,7 +1,7 @@
 ---
 name: hold-message-explicit-scope
 description: "Standing an agent down? Name every forbidden surface — a plain HOLD still lets it edit plan checklists and descriptions"
-source: orchestrator/hold-message-explicit-scope@16
+source: orchestrator/hold-message-explicit-scope@18
 metadata:
   type: feedback
 ---

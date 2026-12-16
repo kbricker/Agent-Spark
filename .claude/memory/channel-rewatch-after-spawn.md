@@ -1,7 +1,7 @@
 ---
 name: channel-rewatch-after-spawn
 description: "An agent gone silent — stuck, or unwatched? Check hive_channel_watching first; any process boundary clears that list"
-source: orchestrator/channel-rewatch-after-spawn@16
+source: orchestrator/channel-rewatch-after-spawn@18
 metadata:
   type: feedback
 ---
@@ -12,6 +12,6 @@ An empty watch list produces **exactly the same observation as a quiet fleet** �
 
 **Coverage:**
 - **Planned restart** is handled: `prepare-restart` requires a watch-list section in the handoff, and the CLAUDE.md consumption block re-establishes it and polls each agent once (events during the restart window are lost). That skill is `scope: global` and byte-identical to canonical — do not "discover" this gap again and propose fleet work for it.
-- **Unplanned restart** (crash, hang, reboot) is NOT covered — no handoff was written, so nothing on disk names who was being coordinated. Raised 2026-08-03, unresolved; Kyle's call whether continuously-maintained state is worth it.
+- **Unplanned restart** (crash, hang, reboot) is NOT covered — no handoff was written, so nothing on disk names who was being coordinated. Raised 2026-08-03, unresolved.
 
 *(The kill-drop bug #149 this file was first written for is FIXED — since 2026-04-17, commit `b78697a`, plan #183; `hive_kill_agent` does not drop watch membership. Don't add defensive re-watches on that basis, and don't re-file it.)*

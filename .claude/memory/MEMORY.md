@@ -30,7 +30,6 @@ Delivered from this agent's bundles: change the bundle, not these lines.
 - gh-cli-is-wonderforge-account.md — Using gh on a kbricker personal repo (Spark)? It's authed as kyle-wf (WonderForge) and can't create PRs there
 - harness-index-size-nag-is-advisory.md — 'Compact MEMORY.md' nag, or at the 25,000 cap? Nag is harness noise; at the cap never drop a line and keep its file
 - kyle-reads-and-directs.md — About to build Kyle a button, or leave him a command to run? Don't — he reads and directs; agents do all housekeeping
-- kyle-sets-start-and-stop.md — About to suggest wrapping up, or start the next thing unprompted? Kyle signals go and stop explicitly — wait for both
 - log-review-findings.md — A review just settled? Not finished until surviving AND skipped findings are in the store via hive_review_finding_add
 - move-tickets-with-work.md — Started or stopped a ticket? Move it (Development/CodeReview/Completed) and declare it: hive_set_status planId or ""
 - never-defer-scope.md — About to trim, shift, or defer what Kyle named? Don't — do the scope exactly; change it only by convincing him first
