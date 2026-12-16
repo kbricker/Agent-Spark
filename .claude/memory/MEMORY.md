@@ -41,6 +41,7 @@ Delivered from this agent's bundles: change the bundle, not these lines.
 - no-claude-artifacts-local-docs-only.md — Publishing a doc, report, chart, or dashboard as a claude.ai Artifact? Never — deliverables land on disk in the project
 - no-commits-in-agents-working-tree.md — About to commit in a clone an agent works in? Check the current branch first — never commit into its working tree
 - no-docstrings.md — Adding a function docstring, or CodeRabbit wants one? Never — 100% rule; ignore the warning, don't sweep existing ones
+- no-made-up-approval-gates.md — Holding work for Kyle's go? Don't — never make up an approval gate; do it, tell him after; never suggest stopping
 - no-new-abstractions-over-canonical-primitives.md — Tempted to wrap repetition in a new helper for DRY? Use the canonical primitive already there, compose inline instead
 - no-new-dependencies-without-auth.md — Adding a package or dependency? Only with a damn-good reason and Kyle's explicit yes — propose via the no-new-deps skill
 - no-shims.md — Moving or renaming code? Delete the old location and update every caller in the same change — no forwarder stub

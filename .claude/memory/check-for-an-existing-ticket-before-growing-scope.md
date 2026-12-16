@@ -1,7 +1,7 @@
 ---
 name: check-for-an-existing-ticket-before-growing-scope
 description: "If Kyle has no context for the question you're about to ask, the scope is yours not his — search for an existing ticket"
-source: core/check-for-an-existing-ticket-before-growing-scope@100
+source: core/check-for-an-existing-ticket-before-growing-scope@104
 metadata:
   type: feedback
 ---
@@ -21,4 +21,4 @@ Kyle, 2026-08-02, on plan #754: *"stop asking about this shit, geez. we have oth
 - Re-homing is cheap and non-destructive: land real checklist items on the owning ticket first, then remove them from the wrong one, then record the disposition in both shaping logs so citations stay resolvable. Never just delete.
 - A "not in scope" section naming where the work went, with item ids, stops the next session pulling it back in.
 
-Related: [[no-unrequested-ux]], [[kyle-sets-start-and-stop]], [[never-defer-scope]], and the `manage-scope-creep` skill (which covers dev/review-time creep; this one is about creep at *shaping* time, which the skill does not catch).
+Related: [[no-unrequested-ux]], [[no-made-up-approval-gates]], [[never-defer-scope]], and the `manage-scope-creep` skill (which covers dev/review-time creep; this one is about creep at *shaping* time, which the skill does not catch).

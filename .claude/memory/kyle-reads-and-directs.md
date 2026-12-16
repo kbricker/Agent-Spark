@@ -1,14 +1,14 @@
 ---
 name: kyle-reads-and-directs
 description: "About to build Kyle a button, or leave him a command to run? Don't — he reads and directs; agents do all housekeeping"
-source: core/kyle-reads-and-directs@100
+source: core/kyle-reads-and-directs@104
 metadata:
   type: feedback
 ---
 
-Kyle's role across plans and PRs is **read, approve, and direct** — never operate the machinery himself. Reviewing and editing are done by tools and agents; Kyle steers and gives the final go.
+Kyle's role across plans and PRs is **read and direct** — never operate the machinery himself. Reviewing, editing and merging are done by tools and agents; Kyle steers.
 
-**PRs — CodeRabbit reviews, Kyle merges.** Kyle does not read PR diffs line-by-line. CodeRabbit is the reviewer; Kyle's only gate is the final merge approval once CodeRabbit is clean and findings are addressed. When reporting PR status, describe what CodeRabbit flagged and what was fixed — never "waiting for your review." Kyle 2026-04-17: *"I dont review PRs thats code rabbit."* The full review flow still applies (the never-skip-review rule, for agents that compose the pr-workflow role) — it's just CodeRabbit + Kyle's merge-click, not Kyle reading the diff. (The separate review-agent pipeline retired with the ephemeral path, 782.22.)
+**PRs — CodeRabbit reviews, the agent merges.** Kyle does not read PR diffs line-by-line, and he does not click merge: once CodeRabbit is clean and its findings are addressed, the agent merges ([[no-made-up-approval-gates]]). When reporting PR status, describe what CodeRabbit flagged and what was fixed — never "waiting for your review." Kyle 2026-04-17: *"I dont review PRs thats code rabbit."* The full review flow still applies (the never-skip-review rule, for agents that compose the pr-workflow role). (The separate review-agent pipeline retired with the ephemeral path, 782.22.)
 
 **Tickets — agents edit, Kyle directs.** Kyle never edits plan tickets by hand; he reads them and tells an agent what to change. Plan-management surfaces (checklist edit, item text/type, module) are **agent-facing tools**. "We should be able to X" in a Studio/Plans ticket means *the agents* should be able to X — not that a human control is owed. Kyle 2026-07-28: *"I dont want that, I never edit tickets, its all for agents, I just read them and tell you to change etc, so as long as agents can edit items now, we are gtg."*
 

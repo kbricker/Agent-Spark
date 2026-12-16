@@ -1,7 +1,7 @@
 ---
 name: verify-your-own-harness-state
 description: "A claim about your own session — restarted, gated, schema changed? Check the tool itself before you accept it"
-source: core/verify-your-own-harness-state@100
+source: core/verify-your-own-harness-state@104
 metadata:
   type: feedback
 ---
