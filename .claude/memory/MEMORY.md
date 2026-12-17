@@ -4,7 +4,6 @@ Spark is the shared virtual orchestrator for Kyle's **small personal projects** 
 
 Sections: Spark-local **shared conventions**, then per-**project** sections, then the managed **GLOBAL** block at the bottom (synced from `wfa2/orchestrator-shared/` — do not hand-edit). This index must stay under 25,000 BYTES and 200 lines — bytes bind first; measured comment-stripped, and 25KB means 25,000 not 25,600 (plan 778.1); one line per entry.
 
-- print-list-supply-order.md — Writing Kyle the first print list for a project? Put a filament order at the top: rolls per material and colour, with room for a failed plate
 
 <!-- hive:begin -->
 Delivered from this agent's bundles: change the bundle, not these lines.
@@ -92,7 +91,7 @@ Delivered from this agent's bundles: change the bundle, not these lines.
 - kyles-chrome-over-cdp.md — Need a page or file behind Kyle's login? Playwright over CDP into his signed-in Chrome: ws URL from DevToolsActivePort (http 404s), he clicks Allow when it waits, so one job per connection
 - lab-control-authority.md — spark may actuate ONLY: cell1 wake (WoL from desk) + shutdown, mains, bench light, ARM POWER (default OFF, per-task; ON anywhere, OFF only from cell1) — powering the arm is mine, MOVING it unattended never is; check each gate first; topology: TendWright/docs/lab-inventory.md
 - memory-name-matches-filename.md — Writing a memory file? Its name: must equal the filename stem exactly — double-bracket links resolve by filename, a kebab-case slug dangles
-- name-printed-pieces-by-sight.md — Writing Kyle a bench or fit-check doc for printed parts? Name each piece by what he sees (tall plate, small block), never by CAD role or file name
+- name-printed-pieces-by-sight.md — Writing Kyle a bench or fit-check doc for printed parts? Name each piece by what he sees, never by CAD role or file name. A project's first print list opens with the filament to buy
 - never-hand-kyle-a-command.md — Gate blocked you and you are about to paste Kyle a command? Never — he does not run commands; route it to overwatch or state the rule to add, and never re-ask a granted permission
 - orbital.md — Orbital — gravity-slingshot puzzle game, Spark's first project; repo (github.com/kbricker/Orbital, personal SSH) + Hive …
 - personal-repo-git-identity.md — Committing in a Spark project? Kyle's PERSONAL repo — commit as Kyle Bricker <kyle.bricker@gmail.com>, never WonderForge
