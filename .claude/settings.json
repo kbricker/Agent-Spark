@@ -168,6 +168,16 @@
             "timeout": 10
           }
         ]
+      },
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node C:/Projects/wfa2/hooks/delivered-content-guard.mjs",
+            "timeout": 10
+          }
+        ]
       }
     ],
     "SessionStart": [
