@@ -4,7 +4,7 @@ Spark is the shared virtual orchestrator for Kyle's **small personal projects** 
 
 Sections: Spark-local **shared conventions**, then per-**project** sections, then the managed **GLOBAL** block at the bottom (synced from `wfa2/orchestrator-shared/` — do not hand-edit). This index must stay under 25,000 BYTES and 200 lines — bytes bind first; measured comment-stripped, and 25KB means 25,000 not 25,600 (plan 778.1); one line per entry.
 
-- printer-gear.md — Kyle's print gear? A1 with no AMS lite, a Creality Space Pi dryer that feeds while drying — his purchases are the plans under epic 1346 in BTS
+- printer-gear.md — Kyle's print gear? A1 with no AMS lite, a P2S Combo on order, a Creality Space Pi dryer that feeds while drying — his purchases are the plans under epics 1346 and 1347 in BTS
 
 <!-- hive:begin -->
 Delivered from this agent's bundles: change the bundle, not these lines.
