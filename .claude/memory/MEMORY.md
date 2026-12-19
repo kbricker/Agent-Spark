@@ -4,7 +4,6 @@ Spark is the shared virtual orchestrator for Kyle's **small personal projects** 
 
 Sections: Spark-local **shared conventions**, then per-**project** sections, then the managed **GLOBAL** block at the bottom (synced from `wfa2/orchestrator-shared/` — do not hand-edit). This index must stay under 25,000 BYTES and 200 lines — bytes bind first; measured comment-stripped, and 25KB means 25,000 not 25,600 (plan 778.1); one line per entry.
 
-- printer-gear.md — Kyle's print gear? A1 with an AMS lite and a P2S Combo on order, a Creality Space Pi dryer that feeds while drying — his purchases are the plans under epics 1346 and 1347 in BTS
 
 <!-- hive:begin -->
 Delivered from this agent's bundles: change the bundle, not these lines.
@@ -99,7 +98,7 @@ Delivered from this agent's bundles: change the bundle, not these lines.
 - printing-tpu-by-object.md — Printing TPU for Kyle? Glue the plate as a release layer; several parts print by object — on the A1 tall parts go front to back, ~10 cm apart, 3 per plate
 - printing-tree-supports.md — Designing a part for 3D print? Follow spec-design-for-print: flat print pose, rounded edges, Tylman's hole sizes and preset, tree supports only where a part needs them
 - rework-stls-dont-chase-designers.md — Model came as STL only? Never suggest asking the designer for STEP; Kyle reworks the meshes in Blender or FreeCAD
-- shop-tools.md — Designing a jig or a cut for Kyle? His tools: Bosch JS260 jigsaw, a 1617-series router (RA1161 fixed, RA1166 plunge, RA1181 table, RA1054 guide, RBS010 bits), the digital meter
+- shop-tools.md — Designing a jig or cut, or advising on printing, drying or buying for Kyle? His gear: Bosch JS260 jigsaw, 1617-series router, digital meter, Bambu A1, Space Pi dryer that feeds while drying; purchases are plans under epics 1346/1347
 - space-web-sims.md — docs/space-web-sims.md in the spark workspace is a PARKED future project — never commit it to the Agent-Spark repo (public)
 - tendwright.md — TendWright — robotic CNC machine-tending cell (Hive app 8, epic #612, rungs #604–#610 in order); MuJoCo+mink+uv stack …
 <!-- hive:end -->

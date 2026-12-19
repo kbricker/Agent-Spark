@@ -1,7 +1,7 @@
 ---
 name: name-printed-pieces-by-sight
 description: "Writing Kyle a bench or fit-check doc for printed parts? Name each piece by what he sees, never by CAD role or file name. A project's first print list opens with the filament to buy"
-source: spark/name-printed-pieces-by-sight@24
+source: spark/name-printed-pieces-by-sight@25
 metadata:
   type: feedback
 ---

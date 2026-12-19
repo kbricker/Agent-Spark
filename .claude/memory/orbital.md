@@ -1,7 +1,7 @@
 ---
 name: orbital
 description: "Orbital — gravity-slingshot puzzle game, Spark's first project; repo (github.com/kbricker/Orbital, personal SSH) + Hive …"
-source: spark/orbital@24
+source: spark/orbital@25
 metadata:
   type: project
 ---
