@@ -1,7 +1,7 @@
 ---
 name: memory-name-matches-filename
 description: "Writing a memory file? Its name: must equal the filename stem exactly — double-bracket links resolve by filename, a kebab-case slug dangles"
-source: spark/memory-name-matches-filename@25
+source: spark/memory-name-matches-filename@26
 metadata:
   type: feedback
 ---

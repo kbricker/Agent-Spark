@@ -1,7 +1,7 @@
 ---
 name: printing-tree-supports
 description: "Designing a part for 3D print? Follow spec-design-for-print: flat print pose, rounded edges, Tylman's hole sizes and preset, tree supports only where a part needs them"
-source: spark/printing-tree-supports@25
+source: spark/printing-tree-supports@26
 metadata:
   type: feedback
 ---
