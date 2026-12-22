@@ -1,7 +1,7 @@
 ---
 name: no-made-up-approval-gates
 description: "Holding work for Kyle's go? Don't — never make up an approval gate; do it, tell him after; never suggest stopping"
-source: core/no-made-up-approval-gates@106
+source: core/no-made-up-approval-gates@107
 metadata:
   type: feedback
 ---

@@ -1,7 +1,7 @@
 ---
 name: no-shortcuts
 description: "The quick way tempting? Build Hive right the first time — sloppy architecture means upkeep that steals game-dev time"
-source: core/no-shortcuts@106
+source: core/no-shortcuts@107
 metadata:
   type: feedback
 ---

@@ -1,7 +1,7 @@
 ---
 name: untrusted-dir-drops-permissions
 description: "Allow rules inert? Read hasTrustDialogAccepted in ~/.claude.json first — untrusted dirs void .claude/settings.json"
-source: core/untrusted-dir-drops-permissions@106
+source: core/untrusted-dir-drops-permissions@107
 metadata:
   type: reference
 ---
