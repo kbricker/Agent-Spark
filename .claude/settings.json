@@ -164,7 +164,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node C:/Projects/wfa2/hooks/jev-subagent-router.mjs --agent spark --enforce",
+            "command": "node C:/Projects/wfa2/hooks/jev-subagent-router.mjs --agent spark --shadow",
             "timeout": 10
           }
         ]
