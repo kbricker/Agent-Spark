@@ -1,7 +1,7 @@
 ---
 name: shop-tools
-description: "Designing a jig or cut, or advising on printing, drying or buying for Kyle? His gear: Bosch JS260 jigsaw, 1617-series router, digital meter, Bambu A1, Space Pi dryer that feeds while drying; purchases are plans under epics 1346/1347"
-source: spark/shop-tools@26
+description: "Designing a jig or cut, or advising on printing, drying or buying for Kyle? His gear: Bosch JS260 jigsaw, 1617-series router, digital meter, Bambu A1 and P2S, Space Pi dryer that feeds while drying; purchases are plans under epics 1346/1347"
+source: spark/shop-tools@30
 metadata:
   type: user
 ---
@@ -25,10 +25,14 @@ Kyle's tools and equipment. The hand and power tools are as he gave them on 2026
     - three edge-forming bits, one of them a 45° chamfer (85597M, 1-5/16" across, bearing-guided)
     - one trimming bit
 - **3D printing.** Each purchase is its own plan in BottleToSpool (app 11): the children of epic 1346 (A1 upgrades) and epic 1347 (the printer fleet), under spec `spec-a1-upgrades-fleet`. Search them (`hive_plan_list` with `parentId` or `search`, and `includeCompleted: true`) before treating his equipment as unknown. Whether an order has arrived is on its plan.
-  - **Printers.** A standard Bambu A1. On 2026-12-19 Kyle ordered an AMS lite for it (1346.3), mainly so a print carries on from a second roll of the same filament, and a P2S Combo (1347.1): an enclosed CoreXY with an AMS 2 Pro that holds and dries four spools.
+  - **Printers.** A standard Bambu A1. On 2026-12-19 Kyle ordered an AMS lite for it (1346.3), mainly so a print carries on from a second roll of the same filament, and a P2S Combo (1347.1), in use as of 2026-12-26.
+    - **The P2S** is an enclosed CoreXY with a 256 mm cube, so it prints the ABS and ASA the open A1 can't. It has no chamber heater: it holds heat by closing its case and switching its air between inside and outside (Bambu's P2S FAQ). The nozzle reaches 300 °C and the bed 110 °C. Its AMS 2 Pro holds and dries four spools.
+    - **In Bambu Studio** the P2S takes Bambu's own presets: printer `Bambu Lab P2S 0.4 nozzle`, process `0.20mm Standard @BBL P2S`, and filaments `… @BBL P2S`. Kyle's own process presets (Tylman) and PETG presets inherit `@BBL A1` ones, so they appear only for the A1. A filament set up with the skill bambu-custom-filaments inherits nothing and has one file per printer, so it lists on both.
   - **Dryer.** A Creality Space Pi (1346.6, bought 2026-11-24): one spool, up to 70 °C, a timer up to 48 h, and a PTFE feed port, so the printer prints from the spool while it dries.
   - **Storage.** PETG and other non-PLA spools live in their sealed bags with desiccant.
 
 **Why (3D printing):** on 2026-12-19 spark hedged on whether the dryer could feed the printer. Kyle: "you should have the equipment info on the dryer".
+
+**Why (P2S):** Kyle asked on 2026-12-26 to update his tools for the new printer. The facts come from his Bambu Studio 02.09.02.65 system presets and Bambu's P2S pages.
 
 Related: [[printing-tree-supports]], [[printing-tpu-by-object]].

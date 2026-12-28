@@ -1,12 +1,23 @@
 ---
 name: tendwright
-description: "TendWright — robotic CNC machine-tending cell (Hive app 8, epic #612, rungs #604–#610 in order); MuJoCo+mink+uv stack …"
-source: spark/tendwright@26
+description: "TendWright — robotic CNC machine-tending cell (Hive app 8, epic #612, rungs #604–#610 in order); MuJoCo+mink+uv; never commit the KE 50 kit files"
+source: spark/tendwright@30
 metadata:
   type: project
 ---
 
 TendWright — robotic CNC machine-tending cell, Python learning project. Repo `C:\Projects\TendWright` (github.com/kbricker/TendWright, personal SSH), Hive app 8, epic plan #612, rungs #604–#610 worked strictly in order.
+
+## KE 50 conveyor kit files
+
+The KE 50 conveyor kit's files live in `C:\Projects\TendWright\cad\ke50\KE50-kit`: the MakerWorld 3MFs, the STEP folders, the guide PDFs, our derived meshes, and the print files we make from kit parts. Kyle had them moved there from Downloads on 2026-12-27.
+
+**Why:** the kit is for personal use only (MakerWorld Standard Digital File License), and the TendWright repo is public. The folder is kept out of git by one line in TendWright's `.git/info/exclude`, next to the gridfinity MakerWorld files. `.gitignore` doesn't list it, so a fresh clone has neither the files nor the rule.
+
+**How to apply:**
+- The `cad/ke50` scripts need `KE50_KIT_DIR` set to that folder. It isn't set in the environment.
+- Write print files made from kit parts into that folder, never into a tracked path.
+- `KE-0001_(KE_50_CONVEYOR-Base_kit) original.3mf` is the untouched base-kit download. The file with the plain name is Kyle's working copy.
 
 ## THE TARGET, in Kyle's words (2026-07-27)
 

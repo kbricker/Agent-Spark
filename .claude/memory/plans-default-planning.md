@@ -1,7 +1,7 @@
 ---
 name: plans-default-planning
 description: "New discovery or finding? SEARCH for a home first — a new ticket is the last resort; status Planning, never Backlog"
-source: core/plans-default-planning@107
+source: core/plans-default-planning@108
 metadata:
   type: feedback
 ---
@@ -32,6 +32,8 @@ The tell that produced the error: the split was drawn on **research vs build**, 
 So the normal life of a ticket is **rough goal → research → shaped scope → build**, all in one plan. Refinement is the ticket's early phase, not a precursor to it. Treating the end of research as the end of the ticket splits at the point nearly every plan passes through, which is how you get two plans for one piece of work.
 
 Practical consequence: when research on a plan concludes and the way forward is clear, the default is to **rewrite that plan's description and checklist in place** and carry on. A plan whose scope changed as it was shaped is working exactly as intended — it does not need a successor.
+
+**A ticket's own warnings stay on that ticket.** When you reshape or retire a ticket, keep the warnings about doing its task in its description or log, and never offer them to Hive's shared knowledge. Kyle, 2026-12-26, when vaexdev offered to save plan 957's warnings to the shared notes: *"this is not appropriate for shared notes, its ticket type info"*. Write a memory only for a fact not tied to one ticket's task; the memory hook offers it to the curator, so there is nothing to ask Kyle.
 
 ## How do you know an existing plan owns it? SEARCH — the test above assumes knowledge you do not have
 

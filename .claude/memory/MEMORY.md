@@ -98,7 +98,7 @@ Delivered from this agent's bundles: change the bundle, not these lines.
 - printing-tpu-by-object.md — Printing TPU for Kyle? Glue the plate as a release layer; several parts print by object — on the A1 tall parts go front to back, ~10 cm apart, 3 per plate
 - printing-tree-supports.md — Designing a part for 3D print? Follow spec-design-for-print: flat print pose, rounded edges, Tylman's hole sizes and preset, tree supports only where a part needs them
 - rework-stls-dont-chase-designers.md — Model came as STL only? Never suggest asking the designer for STEP; Kyle reworks the meshes in Blender or FreeCAD
-- shop-tools.md — Designing a jig or cut, or advising on printing, drying or buying for Kyle? His gear: Bosch JS260 jigsaw, 1617-series router, digital meter, Bambu A1, Space Pi dryer that feeds while drying; purchases are plans under epics 1346/1347
+- shop-tools.md — Designing a jig or cut, or advising on printing, drying or buying for Kyle? His gear: Bosch JS260 jigsaw, 1617-series router, digital meter, Bambu A1 and P2S, Space Pi dryer that feeds while drying; purchases are plans under epics 1346/1347
 - space-web-sims.md — docs/space-web-sims.md in the spark workspace is a PARKED future project — never commit it to the Agent-Spark repo (public)
-- tendwright.md — TendWright — robotic CNC machine-tending cell (Hive app 8, epic #612, rungs #604–#610 in order); MuJoCo+mink+uv stack …
+- tendwright.md — TendWright — robotic CNC machine-tending cell (Hive app 8, epic #612, rungs #604–#610 in order); MuJoCo+mink+uv; never commit the KE 50 kit files
 <!-- hive:end -->
