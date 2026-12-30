@@ -1,12 +1,14 @@
 ---
 name: record-as-you-shape
-description: "A question, answer, or decision just happened? hive_plan_log_add it now, not later — batching loses the WHY record"
-source: core/record-as-you-shape@108
+description: "A question, answer, or decision just happened? hive_plan_log_add it now — a logged question isn't asked until you send it"
+source: core/record-as-you-shape@109
 metadata:
   type: feedback
 ---
 
 Record plan shaping **as it happens** via `hive_plan_log_add` — a question when it is raised, the answer when it is resolved (linked by `questionId`), every scope decision when it is made, every scope split as a deferral. Entries are append-only: a correction is a new entry pointing at what it supersedes, and even a retype is a new `reclassification` entry rather than an edit. Ticket splits go through `hive_plan_fork`, never a hand-rolled `hive_plan_create`. This does not stop when a plan leaves Planning — review-time deferrals and contract changes get logged too.
+
+**A logged question is not an asked one.** Logging a question notifies no one: it is asked only once it is sent to whoever answers it — `hive_send_message` for an agent, the outbox for a person on Slack, your reply when Kyle is the one in your session. Send it in the same step you log it, and add where it went (the outbox id or the thread) to the log. Never report a ticket as waiting on someone until the message is out: for a Slack post, `hive_outbox_get` shows it `Sent`. On plan 1643 (2026-12-29) a question for Geoff sat in the log, unsent, for about 13 hours.
 
 **Invoke the `shaping-log` skill** for the full discipline: the entry types and when each applies, what a good entry contains, the fork and deferral linking rules, contract-change vs findings-only during review, what stays in the repo instead, and how to verify coverage rather than assume it. The skill holds the type list; this file deliberately does not repeat it. It used to say "the five entry types", which went stale the moment #837 added more — an enumeration duplicated between a skill and a memory delivered into every workspace drifts silently, and the delivered copy is the one every agent loads.
 
