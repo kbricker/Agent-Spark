@@ -1,7 +1,7 @@
 ---
 name: cell1-operations
 description: "cell1 (TendWright hardware runtime, Minisforum UM350) — hardware identity, no BIOS update exists, MUJOCO_GL=egl …"
-source: spark/cell1-operations@30
+source: spark/cell1-operations@32
 metadata:
   type: reference
 ---
@@ -22,7 +22,7 @@ cell1 is the TendWright hardware runtime: the box the arm and cameras are wired 
 - **Long-lived services must be launched `nohup setsid <cmd> > log 2>&1 < /dev/null &`.** Wrapping it in a subshell — `(setsid ... &)` — did NOT survive the ssh session teardown, twice. The working form makes the ssh channel hang, which is fine: run that Bash call in the background and verify on a fresh connection.
 - **Verify on a SEPARATE connection.** A launch and its verification in one ssh command can both report success while the process dies with the channel.
 - **Do not restart or kill services on cell1 without asking Kyle first** (standing rule). Reading state is always fine.
-- **I CAN shut cell1 down.** Kyle added a scoped sudoers rule: `(root) NOPASSWD: /usr/sbin/poweroff, /usr/sbin/shutdown, /usr/bin/systemctl poweroff`. Everything else root still needs him.
+- **I CAN shut cell1 down.** Kyle added a scoped sudoers rule: `(root) NOPASSWD: /usr/sbin/poweroff, /usr/sbin/shutdown, /usr/bin/systemctl poweroff`. I CAN also update it: `ssh cell1 'sudo -n /usr/local/sbin/cell-admin upgrade'` (plan 744.1, proven 2026-12-31). Never power cell1 off until `systemctl is-active cell-upgrade` says `inactive`. The log, and what an update can leave for later: `hardware/cell1/README.md`. Any other root job needs Kyle's password: open a window on the desk PC running `ssh -t cell1 'sudo ...'`, check it is really on screen, and he types it there.
 - **I CAN wake cell1 from the desk**: `uv run python -m hardware.bench.wake cell1` in `C:\Projects\TendWright` (WoL; proven 2026-08-06, sshd in 24 s from full off). BIOS was always willing; the OS side is armed by `wol-enp4s0.service`. cell1 stays off when idle.
 - **`sudo -n true` is the WRONG test and I got this wrong on 2026-07-29** — it probes the general `(ALL:ALL) ALL` entry, which needs a password, so it fails even when a scoped NOPASSWD grant exists. I told Kyle I could not shut the box down while a rule to do exactly that was sitting in sudoers. **Always `sudo -n -l`** to see what is actually permitted.
 - `v4l2-ctl` is **not installed**. Query cameras through OpenCV instead.

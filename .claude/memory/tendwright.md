@@ -1,7 +1,7 @@
 ---
 name: tendwright
 description: "TendWright — robotic CNC machine-tending cell (Hive app 8, epic #612, rungs #604–#610 in order); MuJoCo+mink+uv; never commit the KE 50 kit files"
-source: spark/tendwright@30
+source: spark/tendwright@32
 metadata:
   type: project
 ---

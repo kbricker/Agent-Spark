@@ -1,7 +1,7 @@
 ---
 name: lab-control-authority
-description: "spark may actuate ONLY: cell1 wake (WoL from desk) + shutdown, mains, bench light, ARM POWER (default OFF, per-task; ON anywhere, OFF only from cell1) — powering the arm is mine, MOVING it unattended never is; check each gate first; topology: TendWright/docs/lab-inventory.md"
-source: spark/lab-control-authority@30
+description: "spark may actuate ONLY: cell1 wake (WoL from desk) + shutdown + update, mains, bench light, ARM POWER (default OFF, per-task; ON anywhere, OFF only from cell1) — powering the arm is mine, MOVING it unattended never is; check each gate first; topology: TendWright/docs/lab-inventory.md"
+source: spark/lab-control-authority@32
 metadata:
   type: reference
 ---
@@ -18,6 +18,9 @@ failure mode is not forgetting an IP — it is forgetting that I am allowed.
 - **Start and stop my own processes** — soaks, samplers, test harnesses.
 - **Shut cell1 down**: `ssh cell1 'sudo -n /usr/sbin/shutdown -h now'`. Kyle
   added a scoped NOPASSWD rule for poweroff/shutdown/`systemctl poweroff`.
+- **Update cell1's packages and snaps**:
+  `ssh cell1 'sudo -n /usr/local/sbin/cell-admin upgrade'`. Don't power it
+  off until `systemctl is-active cell-upgrade` says `inactive`.
 - **Wake cell1 up** from the desk: `uv run python -m hardware.bench.wake
   cell1` (WoL; proven from full power-off 2026-08-06, sshd in 24 s). cell1
   stays OFF when idle — wake it as the first step of cell work, shut it
@@ -56,7 +59,8 @@ nothing about whether the guard works.
 
 ## Kyle's, not mine
 
-- `apt` and anything else root — hand him the command.
+- Any other root job: he types the password into a window I open on the
+  desk PC. Never hand him a command.
 - Restarting camserve or other services — ask first.
 - **Moving the arm unattended** — the e-stop is a keypress that does not
   exist with nobody at the bench (#712.11). Hold this one hardest.
