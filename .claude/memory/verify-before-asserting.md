@@ -1,7 +1,7 @@
 ---
 name: verify-before-asserting
 description: "Stating as fact something unchecked this turn? Verify — another agent agreeing, or your own past words, isn't proof"
-source: core/verify-before-asserting@109
+source: core/verify-before-asserting@110
 metadata:
   type: feedback
 ---

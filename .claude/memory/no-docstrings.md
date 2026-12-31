@@ -1,7 +1,7 @@
 ---
 name: no-docstrings
 description: "Adding a function docstring, or CodeRabbit wants one? Never — 100% rule; ignore the warning, don't sweep existing ones"
-source: core/no-docstrings@109
+source: core/no-docstrings@110
 metadata:
   type: feedback
 ---

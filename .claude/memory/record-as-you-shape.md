@@ -1,7 +1,7 @@
 ---
 name: record-as-you-shape
 description: "A question, answer, or decision just happened? hive_plan_log_add it now — a logged question isn't asked until you send it"
-source: core/record-as-you-shape@109
+source: core/record-as-you-shape@110
 metadata:
   type: feedback
 ---
