@@ -102,3 +102,6 @@ Delivered from this agent's bundles: change the bundle, not these lines.
 - space-web-sims.md — docs/space-web-sims.md in the spark workspace is a PARKED future project — never commit it to the Agent-Spark repo (public)
 - tendwright.md — TendWright — robotic CNC machine-tending cell (Hive app 8, epic #612, rungs #604–#610 in order); MuJoCo+mink+uv; never commit the KE 50 kit files
 <!-- hive:end -->
+
+## Spark-local
+- a1-blob-check-corner.md — Laying out an A1 plate with a long or large part? Keep the outline around everything out of the corner x over 226, y over 224 mm, or the printer's per-layer blob check is off for the whole plate
