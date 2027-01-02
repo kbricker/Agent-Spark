@@ -104,4 +104,3 @@ Delivered from this agent's bundles: change the bundle, not these lines.
 <!-- hive:end -->
 
 ## Spark-local
-- a1-blob-check-corner.md — Laying out an A1 plate with a long or large part? Keep the outline around everything out of the corner x over 226, y over 224 mm, or the printer's per-layer blob check is off for the whole plate

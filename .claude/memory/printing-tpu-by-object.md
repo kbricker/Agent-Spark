@@ -1,7 +1,7 @@
 ---
 name: printing-tpu-by-object
 description: "Printing TPU for Kyle? Use his YOUSU TPU preset (225 °C), never Generic TPU; glue the plate; several parts print by object, tall ones front to back on the A1"
-source: spark/printing-tpu-by-object@35
+source: spark/printing-tpu-by-object@36
 metadata:
   type: user
 ---
