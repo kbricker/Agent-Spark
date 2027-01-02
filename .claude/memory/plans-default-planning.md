@@ -1,7 +1,7 @@
 ---
 name: plans-default-planning
 description: "New discovery or finding? SEARCH for a home first — a new ticket is the last resort; status Planning, never Backlog"
-source: core/plans-default-planning@110
+source: core/plans-default-planning@111
 metadata:
   type: feedback
 ---

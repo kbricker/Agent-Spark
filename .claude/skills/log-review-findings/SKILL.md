@@ -42,7 +42,8 @@ Per finding:
 | `plan` | plan number as text — prefer the raw number ("632"); dotted display numbers ("623.6") also work (the store token-matches both, the dashboard panel queries both) |
 | `reviewer` | `internal-adversarial` for subagent/self review; `coderabbit` for transcribed CR catches; something honest otherwise (e.g. `deploy-regression`) |
 | `lens` | the review dimension that caught it: security, concurrency, quality, … |
-| `category` | kebab-case class: security-xss, crash-consistency, availability-dos, correctness, efficiency, consistency, maintainability |
+| `defectClass` | **required**: exactly one of the 18 values listed below this table. A call with any finding missing it, or giving a value not on the list, is refused whole |
+| `category` | optional free text for your lens's own vocabulary |
 | `severity` | critical / major / minor |
 | `criterion` | task-ripeness criterion 0–6 — which planning check would have prevented this. Set it when you can tell; omit when you can't |
 | `outcome` | fixed / skipped / no_change_needed / open — **log skipped findings too**, with the reason in `summary`; a deliberately-declined catch is signal. `open` (plan #867) = confirmed and accepted with the fix NOT landed yet |
@@ -50,6 +51,27 @@ Per finding:
 | `pattern` | **the mineable field** — the generalized shape, not the specific bug. "escaper safe for element content reused in attribute context", not "escapeHtml missed quotes in plans.js" |
 
 `loggedByAgent` and timestamps are stamped server-side from your key — never send them.
+
+The 18 values of `defectClass`:
+
+- `state-lifecycle`: an init, reset, reuse or teardown gap, such as a stale cache, leaked state, or a mode switch that keeps old state
+- `spec-contradiction`: a doc, rule, comment or plan text contradicts itself or the code
+- `data-integrity`: identity, dedup, encoding, parsing, rounding or dates corrupt or lose data
+- `race-ordering`: check-then-act, overlapping runs, or an operation admitted before a stop takes effect
+- `contract-break`: a consumer, sibling or mirror not updated, or an API, schema or format mismatch across a boundary
+- `test-gap`: a test is missing, or a test cannot fail without the behaviour it names
+- `scope-exceedance`: a condition or change applies more broadly than intended
+- `crash-consistency`: an interruption between steps leaves partial, replayed or lost state
+- `false-success`: a failure, skip or unfinished step reported as success
+- `unbounded`: a wait, loop, retry, scan or resource with no bound, timeout or exit
+- `input-validation`: caller, file or network input not checked for shape, size, type or range
+- `error-handling`: an error swallowed, a wrong exit code or status, or a missing failure path
+- `secret-exposure`: a credential reaches output, logs or another party
+- `security-other`: injection, XSS, path traversal, missing authorization
+- `ui-behaviour`: a rendering, layout, interaction or accessibility defect
+- `game-logic`: a game rule or simulation behaving wrongly
+- `performance`: needless time, memory or requests
+- `other`: none of the above; the summary says what it is
 
 ## Discipline
 

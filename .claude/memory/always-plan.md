@@ -1,7 +1,7 @@
 ---
 name: always-plan
 description: "No ticket before the gate: about to PR, merge, push shared, write a class or deploy, or told plan/ship — plan first"
-source: core/always-plan@110
+source: core/always-plan@111
 metadata:
   type: feedback
 ---
