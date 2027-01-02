@@ -1,7 +1,7 @@
 ---
 name: shop-tools
 description: "Designing a jig or cut, or advising on printing, drying or buying for Kyle? His gear: Bosch JS260 jigsaw, 1617-series router, digital meter, Bambu A1 and P2S, Space Pi dryer that feeds while drying; purchases are plans under epics 1346/1347"
-source: spark/shop-tools@32
+source: spark/shop-tools@33
 metadata:
   type: user
 ---
