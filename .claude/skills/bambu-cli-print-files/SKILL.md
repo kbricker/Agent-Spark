@@ -1,6 +1,6 @@
 ---
 name: bambu-cli-print-files
-description: Build Kyle a ready-to-print Bambu 3mf headlessly with Bambu Studio's CLI, or change settings in one. The CLI resolves no inherits or include yet reports Success, and his Studio reverts any edited process value that different_settings_to_system leaves out, so flatten his presets first, list each changed key, set per-part settings in the 3mf, and prove it by slicing a copy. Use whenever you make or change him a print file without the GUI.
+description: Build Kyle a ready-to-print Bambu 3mf headlessly with Bambu Studio's CLI, or change settings in one. The CLI resolves no inherits or include yet reports Success, and his Studio reverts any edited process value that different_settings_to_system leaves out, so flatten his presets first, list each changed key, set per-part settings in the 3mf, and prove it by slicing a copy. A 3mf keeps its own copy of the filament's values, so check them against the roll's label, and update the files already made when he changes a filament preset. Use whenever you make or change him a print file without the GUI.
 ---
 
 # Bambu print files from the CLI
@@ -16,5 +16,6 @@ Bambu Studio's CLI (`C:\Program Files\Bambu Studio\bambu-studio.exe`) builds the
   - To see what his Studio really loaded, read its autosave at `%TEMP%\bamboo_model\<day>\<time>#<pid>#*\.3mf`, where `origin.txt` names the file opened.
   - Why: on 2026-12-27 the KE-0015 gear's support fixes (support pattern, support speed, support trim and independent support layer height) never reached his prints, and three prints failed before his live project showed the reverted values.
 - **Prove it on a sliced copy** (`--slice 0`). Its G-code should show the printer's header (`;===== machine: A1` on the A1; the P2S's start G-code has no `machine:` line, so look for `;======== P2S start gcode`), `M109 S<filament temp>` and `M190 S<bed temp>`. Its `slice_info.config` gives the time and the weight; check the weight against the solid volume. It cannot show that his Studio will drop a value, so the list check above still applies. Hand Kyle the unsliced file.
+- **Check the filament against the roll, and update old files when a preset changes.** A 3mf keeps its own copy of the filament's values, and changing a preset later does not change a file already made. Before handing a file over, check its temperatures against the label on the roll Kyle will print with; the proof copy shows the nozzle's as `M109 S<temp>`. When he changes a filament preset, update every file already made with it, and prove each one again. Why: on 2027-01-01 the conveyor feet were at 240 °C for his YOUSU TPU roll, whose label gives 205–230 °C ([[printing-tpu-by-object]]), and the arm stand was still at 240 °C after he moved his PETG preset to 245 °C.
 
 Related: [[printing-tree-supports]], [[name-printed-pieces-by-sight]].

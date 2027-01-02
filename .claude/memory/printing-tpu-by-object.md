@@ -1,10 +1,12 @@
 ---
 name: printing-tpu-by-object
-description: "Printing TPU for Kyle? Glue the plate as a release layer; several parts print by object — on the A1 tall parts go front to back, ~10 cm apart, 3 per plate"
-source: spark/printing-tpu-by-object@33
+description: "Printing TPU for Kyle? Use his YOUSU TPU preset (225 °C), never Generic TPU; glue the plate; several parts print by object, tall ones front to back on the A1"
+source: spark/printing-tpu-by-object@35
 metadata:
   type: user
 ---
+
+Kyle's TPU roll is YOUSU, and its label gives 205–230 °C. Print it with his custom filament YOUSU TPU, at 225 °C, set up for the A1 and the P2S on 2027-01-01. Never use Bambu's Generic TPU: it prints at 240 °C. A print file keeps its own copy of the filament's values, so check the file as well (the skill bambu-cli-print-files).
 
 Kyle's TPU doesn't flow cleanly when the nozzle hops between parts on one plate: it leaves hundreds of fine strands between them (Kyle, 2026-10-08, printing the conveyor cones).
 

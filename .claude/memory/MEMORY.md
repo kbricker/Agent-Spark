@@ -95,7 +95,7 @@ Delivered from this agent's bundles: change the bundle, not these lines.
 - never-hand-kyle-a-command.md — Gate blocked you and you are about to paste Kyle a command? Never — he does not run commands; route it to overwatch or state the rule to add, and never re-ask a granted permission
 - orbital.md — Orbital — gravity-slingshot puzzle game, Spark's first project; repo (github.com/kbricker/Orbital, personal SSH) + Hive …
 - personal-repo-git-identity.md — Committing in a Spark project? Kyle's PERSONAL repo — commit as Kyle Bricker <kyle.bricker@gmail.com>, never WonderForge
-- printing-tpu-by-object.md — Printing TPU for Kyle? Glue the plate as a release layer; several parts print by object — on the A1 tall parts go front to back, ~10 cm apart, 3 per plate
+- printing-tpu-by-object.md — Printing TPU for Kyle? Use his YOUSU TPU preset (225 °C), never Generic TPU; glue the plate; several parts print by object, tall ones front to back on the A1
 - printing-tree-supports.md — Designing a part for 3D print? Follow spec-design-for-print: flat print pose, rounded edges, Tylman's hole sizes and preset, tree supports only where a part needs them
 - rework-stls-dont-chase-designers.md — Model came as STL only? Never suggest asking the designer for STEP; Kyle reworks the meshes in Blender or FreeCAD
 - shop-tools.md — Designing a jig or cut, or advising on printing, drying or buying for Kyle? His gear: Bosch JS260 jigsaw, 1617-series router, digital meter, Bambu A1 and P2S, Space Pi dryer that feeds while drying; purchases are plans under epics 1346/1347
